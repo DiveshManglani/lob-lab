@@ -7,6 +7,10 @@ No API keys, no cloud.
 > **Research and education only. Not investment advice.** LOB Lab gives no signals or predictions and does not
 > place trades. The bundled model is a pipeline demo with no demonstrated edge. Do not trade on it.
 
+## Demo
+
+See the executed demo notebook with real outputs and charts: https://diveshmanglani.github.io/lob-lab/demo.html
+
 ## Editions
 | | Free (MIT) | Pro |
 |---|---|---|
