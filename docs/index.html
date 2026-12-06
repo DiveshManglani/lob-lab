@@ -25,7 +25,7 @@ footer{padding:30px 0 60px;color:var(--mut);font-size:14px;border-top:1px solid 
 <header><div class="tag">LOB Lab</div>
 <h1>Record, replay and test crypto order books on your own laptop</h1>
 <p class="lead">Collect live order book and trade data from free public exchange feeds, rebuild it exactly, and measure what resting orders really get: fills, queue position and adverse selection. No API keys. No cloud bill.</p>
-<div class="btns"><a class="b p" href="https://buy.polar.sh/polar_cl_NqSRs60MTSmv2HIs6u4TItAVGJg5Izwj6LYu72kZFax" id="buy">Get Pro, $49 one-time</a><a class="b" href="https://github.com/DiveshManglani/lob-lab" id="gh">Free version on GitHub</a></div></header>
+<div class="btns"><a class="b p" href="https://buy.polar.sh/polar_cl_NqSRs60MTSmv2HIs6u4TItAVGJg5Izwj6LYu72kZFax" id="buy">Get Pro, $49 one-time</a><a class="b" href="https://github.com/DiveshManglani/lob-lab" id="gh">Free version on GitHub</a><a class="b" href="demo.html">See the demo</a></div></header>
 
 <section><h2>What it does</h2><div class="g">
 <div class="c"><h3>Record</h3><p>Live Kraken and Bybit order books plus trades, saved as Parquet. Built to run unattended and reconnect on its own.</p></div>
@@ -44,9 +44,12 @@ footer{padding:30px 0 60px;color:var(--mut);font-size:14px;border-top:1px solid 
 <tr><td>Small state-space (Mamba-style) model, CPU, training script</td><td class="n">No</td><td class="y">Yes</td></tr>
 <tr><td>Executed demo notebook and sample data</td><td class="n">No</td><td class="y">Yes</td></tr></table></section>
 
+<section><h2>See it run before you pay</h2>
+<p>The Pro package ships with an executed demo notebook: a real 4-minute Kraken BTC/USD recording replayed checksum by checksum (78,787 of 78,787 matched), a passive-fill simulation with markout, feature building and a small model training run, with charts and outputs included. <a style="color:var(--ac)" href="demo.html">View the demo</a> - same code, same outputs you get after <code>pip install</code>.</p></section>
+
 <section id="pro"><div class="g"><div class="c"><div class="tag">Pro</div><div class="price">$49 <span style="font-size:16px;color:var(--mut);font-weight:400">one-time</span></div>
 <ul><li>Everything above, as a pip-installable package</li><li>Personal and internal research use</li><li>Updates for the 0.x series</li></ul>
-<div class="btns"><a class="b p" href="https://buy.polar.sh/polar_cl_NqSRs60MTSmv2HIs6u4TItAVGJg5Izwj6LYu72kZFax" id="buy2">Buy with Polar</a></div></div>
+<div class="btns"><a class="b p" href="https://buy.polar.sh/polar_cl_NqSRs60MTSmv2HIs6u4TItAVGJg5Izwj6LYu72kZFax" id="buy2">Buy with Polar</a><a class="b" href="demo.html">Try the demo first</a></div></div>
 <div class="c"><h3>Quick start</h3><pre>unzip lob-lab-pro.zip && pip install ./lob-lab-pro
 lob-record --exchange kraken \
   --symbols BTC/USD,ETH/USD --seconds 0
@@ -61,6 +64,6 @@ lob-train feat.npz</pre></div></div></section>
 <section><h2>FAQ</h2>
 <p><b>Do I need API keys or paid data?</b> No. It uses free public WebSocket feeds.</p>
 <p><b>What hardware?</b> Any laptop. Python 3.9 or newer. The model runs on CPU.</p>
-<p><b>Refunds?</b> Payments are processed by Polar as merchant of record. If anything is wrong with your purchase, email divmanglani@gmail.com and we will make it right.</p></section>
+<p><b>Refunds?</b> No refunds. Pro is a digital download, so all sales are final. Try before you buy: the <a style="color:var(--ac)" href="https://github.com/DiveshManglani/lob-lab">free version</a> and the <a style="color:var(--ac)" href="demo.html">demo with real outputs</a> show exactly what you get. Payments are processed by Polar as merchant of record.</p></section>
 <footer>LOB Lab. Research and education only. Not investment advice. Exchange names are trademarks of their owners and are used only to describe compatibility; this project is not affiliated with Kraken or Bybit.</footer>
 </div></body></html>
