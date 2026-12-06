@@ -1,0 +1,8 @@
+exchange: kraken
+ws_url: wss://ws.kraken.com/v2
+symbols: ["BTC/USD"]
+depth: 100
+checksum_depth: 10
+parquet_dir: data/raw
+flush_every: 2000
+reconnect_backoff: {min_s: 1, max_s: 30}
