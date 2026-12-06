@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lob-lab"
+version = "0.1.0"
+description = "Local-first crypto limit-order-book recorder, exact replay, fill simulator and small SSM model. Research only."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["websockets>=12", "pyarrow", "pyyaml", "numpy"]
+
+[project.scripts]
+lob-record = "data_engine.recorder:main"
+lob-collect = "data_engine.lob_collector:main"
+
+[tool.setuptools]
+packages = ["data_engine", "data_engine.exchanges", "sim"]
